@@ -1,0 +1,44 @@
+{
+  "autos": [
+    {
+      "id": "1",
+      "marca": "Toyota",
+      "modelo": "Corolla",
+      "año": 2023,
+      "precio": 25000,
+      "color": "Plata"
+    },
+    {
+      "id": "2",
+      "marca": "Honda",
+      "modelo": "Civic",
+      "año": 2022,
+      "precio": 23500,
+      "color": "Negro"
+    },
+    {
+      "id": "3",
+      "marca": "Ford",
+      "modelo": "Mustang",
+      "año": 2024,
+      "precio": 45000,
+      "color": "Rojo"
+    },
+    {
+      "id": "4",
+      "marca": "Chevrolet",
+      "modelo": "Camaro",
+      "año": 2023,
+      "precio": 42000,
+      "color": "Amarillo"
+    },
+    {
+      "id": "5",
+      "marca": "Nissan",
+      "modelo": "Versa",
+      "año": 2024,
+      "precio": 20000,
+      "color": "Azul"
+    }
+  ]
+}
